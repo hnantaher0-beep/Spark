@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://spark-b8j.pages.dev/sitemap.xml
